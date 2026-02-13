@@ -1,0 +1,35 @@
+[
+  {
+    "id": "beach-resort",
+    "title": "Beach Resort Package",
+    "short": "3-night beachfront stay with excursions",
+    "price_usd": 420.00,
+    "price_pi": null,
+    "image": "https://via.placeholder.com/720x400?text=Beach+Resort",
+    "image_srcset": "https://via.placeholder.com/400x222?text=Beach+Resort 400w, https://via.placeholder.com/720x400?text=Beach+Resort 720w, https://via.placeholder.com/1024x576?text=Beach+Resort 1024w",
+    "features": ["Airport transfer", "Breakfast included", "1 guided excursion"],
+    "slug": "beach-resort"
+  },
+  {
+    "id": "adventure-tours",
+    "title": "Adventure Tours",
+    "short": "Multi-day guided outdoor adventures",
+    "price_usd": 680.00,
+    "price_pi": null,
+    "image": "https://via.placeholder.com/720x400?text=Adventure+Tours",
+    "image_srcset": "https://via.placeholder.com/400x222?text=Adventure+Tours 400w, https://via.placeholder.com/720x400?text=Adventure+Tours 720w, https://via.placeholder.com/1024x576?text=Adventure+Tours 1024w",
+    "features": ["Guided hikes", "Safety equipment", "Local meals"],
+    "slug": "adventure-tours"
+  },
+  {
+    "id": "city-escape",
+    "title": "City Escape",
+    "short": "2-night curated city tour with experiences",
+    "price_usd": 260.00,
+    "price_pi": null,
+    "image": "https://via.placeholder.com/720x400?text=City+Escape",
+    "image_srcset": "https://via.placeholder.com/400x222?text=City+Escape 400w, https://via.placeholder.com/720x400?text=City+Escape 720w, https://via.placeholder.com/1024x576?text=City+Escape 1024w",
+    "features": ["City tour", "Museum passes", "Hotel stay"],
+    "slug": "city-escape"
+  }
+]

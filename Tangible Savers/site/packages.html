@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packages — Tangible Savers</title>
+  <meta name="description" content="Browse curated travel packages by Tangible Savers.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="msapplication-TileColor" content="#00C6FF">
+  <link rel="apple-touch-icon" href="/assets/icon-192.svg">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><img src="assets/tangiblesavers-logo.svg" alt="Tangible Savers logo" class="logo logo--prominent logo--standout"></a>
+      <nav class="nav"><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="packages.html" aria-current="page">Packages</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Travel Packages</h1>
+    <p>Choose from our curated travel packages. Click "Book" to start the checkout process (Pi payments supported — sandbox available).</p>
+
+    <section id="packages-list" class="grid cards packages-grid" aria-live="polite">
+      <!-- Packages are rendered here by JS -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Tangible Savers</p>
+    </div>
+  </footer>
+
+  <script src="js/packages.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
